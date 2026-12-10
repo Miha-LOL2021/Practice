@@ -1,0 +1,14 @@
+p {
+    text-align: center;
+    font-family: Arial;
+}
+
+.p1 {
+    background-color: rgb(225, 60, 60);
+    color: #ffffff;
+    padding: 25px 0px;
+}
+
+.link1 {
+    color: #ffffff;
+}   

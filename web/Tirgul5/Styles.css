@@ -1,0 +1,70 @@
+body {
+    background-image: url(https://resilienceforward.com/wp-content/uploads/2026/03/FIFA-World-Cup-2026.webp);
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+    font-family: Arial ;
+    color: rgb(246, 255, 247);
+    margin: 0;
+    overflow-x: hidden;
+}
+.p1 {
+    color: rgb(100, 245, 126);
+    font-weight: bold;
+    margin: 6px;
+    font-size: 20px;
+    transition: transform 0.25s;
+}
+
+.p1:hover {
+    transform: scale(1.1);
+}
+.p2 {
+    font-weight: bold;
+    margin: 6px;
+    font-size: 40px;
+    transition: transform 0.25s;
+}
+
+.p2:hover {
+    transform: scale(1.05);
+}
+
+.p3 {
+    font-weight: bold;
+    padding-right: 0px;
+    margin: 6px;
+    font-size: 50px;
+    transition: transform 0.25s;
+}
+
+.p3:hover {
+    transform: scale(1.05);
+}
+
+.p4 {
+    margin: 6px;
+    font-size: 20px;
+    transition: transform 0.25s;
+}
+
+.p4:hover {
+    transform: scale(1.1);
+}
+.button1 {
+    background-color: rgb(0, 207, 111);
+    color: rgb(246, 255, 247);
+    border: none;
+    border-radius: 20px;
+    padding: 5px 12px;
+    margin-top: 8px;
+    transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+
+.button1:hover {
+    background-color: rgb(246, 255, 247);
+    color: rgb(0, 207, 111);
+    transform: scale(1.1);
+}

@@ -1,0 +1,14 @@
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    background-color: lightslategray;
+    color: white;
+    border: 2px solid lightslategray;
+    border-radius: 4px;
+    padding: 5px 10px;
+    transition: background 0.25s, color 0.25s;
+}
+button:hover {
+    background-color: white;
+    color: lightslategray;
+}
