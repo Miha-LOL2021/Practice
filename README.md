@@ -1,57 +1,17 @@
 Practice
 
-Exercises I wrote while learning C#, Python and a bit of HTML/CSS/JS. They're not real projects, just practice, but I wanted them in one place so you can see how I write code.
+My exercises in C#, Python and HTML/CSS/JS. Every folder is a separate small program, and most of them are about one topic I was learning at the time: classes, inheritance, exceptions, files, a bit of networking and a bit of web.
 
-C#
+The C# part is the biggest. Most of it is .NET 10 console apps, you open the .slnx or .csproj in Visual Studio and run it, or run dotnet run inside the folder.
 
-Most of these are .NET 10 console apps. Open the .slnx or .csproj and run, or use dotnet run in the folder.
+OOP1 to OOP6 are larger exercises where I model some system with classes. OOP1 is a library with books and three kinds of subscribers (basic, student and disabled), with borrowing, returns and fines. OOP2 is parcel delivery: clients, members and VIP members, addresses split into zones, and regular and fast delivery. OOP3 is a hotel with rooms, guests, a minibar with drinks and snacks, and check-in and check-out. OOP4 is something like a social network with users, workplaces, posts, comments, likes and connections between people. OOP5 is a music service where users have different permissions (admin, premium and regular) and there are songs, albums, playlists and a login. OOP6 is a car importer that keeps cars, cars on display and sold cars. In OOP1, OOP2 and OOP5 I also wrote my own exceptions, for example for a book or a subscriber that already exists.
 
-OOP1 is a library: books, subscribers (basic, student, disabled), borrowing, returns and fines.
+MovieShop is a movie rental shop: every DVD copy points to a movie and has its own price per day, and clients borrow and return copies.
 
-OOP2 is parcel delivery: clients, members and VIP members, addresses, zones, regular and fast delivery.
+The smaller C# folders are shorter exercises. Tirgul1 is a simple bank account, Tirgul2 is a smart fridge that tracks items and their expiration dates, and Tirgul3 prints the Fibonacci numbers up to the number you enter. Tirgul4 is inheritance with animals: Tirgul4-1 is the basic version and Tirgul4-2 adds a cat, a dog and a menu. That one is .NET Framework 4.7.2, so it only runs on Windows.
 
-OOP3 is a hotel: rooms, guests, a minibar with drinks and snacks, check-in and check-out.
+The Python folders run with plain python, nothing to install except in Tirgul5. Tirgul1 is a smart home with lights, a speaker and a thermostat, and its output text is in Russian. Tirgul2 is a contact book in the console that saves to contacts.json, the file is created on the first save. Tirgul3 is small Book and Library classes. Tirgul4 is a few small tasks: Batman paying for the Batmobile in coins and bills, getting the digits of a number, a simple RSA, and merging and counting words in text files. Tirgul5 is a window made with PySide6 from a .ui file (it needs pip install PySide6) and a socket chat client.
 
-OOP4 is something like a social network: users, workplaces, posts, comments, likes, connections.
+The web folders are opened straight in the browser, no server needed. In Tirgul2 to Tirgul6 I copied parts of real pages with HTML and CSS: a tweet button, styled buttons, a shop banner, a ticket card and profile cards. Tirgul7 to Tirgul10 have JavaScript. Tirgul7 is rock paper scissors that keeps the score in localStorage, Tirgul8 compares the prices of two products, Tirgul9 is typing into the page and a small price calculator, and Tirgul10 is small functions like reversing an array, finding the min and max and counting words.
 
-OOP5 is a music service: users with different permissions (admin, premium, regular), songs, albums, playlists, login.
-
-OOP6 is a car importer: cars, cars on display, sold cars.
-
-MovieShop is a movie rental shop with DVD copies and clients.
-
-Tirgul1 is a simple bank account.
-
-Tirgul2 is a smart fridge that tracks items and their expiration dates.
-
-Tirgul3 prints the Fibonacci numbers up to the number you enter.
-
-Tirgul4 is inheritance with animals: Tirgul4-1 is the basic version, Tirgul4-2 adds a cat, a dog and a menu (.NET Framework 4.7.2).
-
-Python
-
-Tirgul1 is a smart home with lights, a speaker and a thermostat (the output text is in Russian).
-
-Tirgul2 is a contact book in the console, saved to contacts.json (created on first save).
-
-Tirgul3 is small Book and Library classes.
-
-Tirgul4 is small tasks: Batman paying for the Batmobile in coins and bills, digits of a number, RSA, working with files.
-
-Tirgul5 is a window made with PySide6 from a .ui file (pip install PySide6), and a socket chat client.
-
-Web
-
-Open the .html file in a browser.
-
-Tirgul2 to Tirgul6 copy parts of real pages with HTML and CSS: a tweet button, styled buttons, a shop banner, a ticket card, profile cards.
-
-Tirgul7 is rock paper scissors, the score is saved in localStorage.
-
-Tirgul8 compares the prices of two products.
-
-Tirgul9 is typing into the page and a small price calculator.
-
-Tirgul10 is small functions: reverse an array, min and max, count words.
-
-Known issues: python/Tirgul5/Socket.py connects to an IP from my home network. In web/Tirgul4 and web/Tirgul5 the HTML links styles.css but the file is Styles.css, so on Linux or GitHub Pages the styles won't load.
+One thing to know before running: python/Tirgul5/Socket.py connects to a fixed IP from my home network, so change it to your own server first.
